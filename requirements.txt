@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+accelerate
+peft
+bitsandbytes
+trl
+wandb
+numpy
+pandas
+scikit-learn
+tqdm
+protobuf 
